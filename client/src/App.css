@@ -1,0 +1,218 @@
+/* --- Global Styles & Layout --- */
+body {
+    background-color: #f3f4f6;
+    font-family: 'Inter', sans-serif;
+}
+
+.container {
+    max-width: 64rem;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #111827;
+    letter-spacing: -0.025em;
+}
+
+.header p {
+    margin-top: 0.5rem;
+    color: #4b5563;
+    font-size: 1.125rem;
+}
+
+/* --- Card Styles --- */
+.card {
+    background-color: white;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.05);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.card h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #1f2937;
+}
+
+/* --- Form Styles --- */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+}
+
+.form-grid label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #4b5563;
+    margin-bottom: 0.5rem;
+}
+
+.input-field {
+    display: block;
+    width: 100%;
+    padding: 0.625rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.4);
+}
+
+.submit-button {
+    margin-top: 2rem;
+    width: 100%;
+    background-color: #2563eb;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #1d4ed8;
+}
+
+.submit-button:disabled {
+    background-color: #93c5fd;
+    cursor: not-allowed;
+}
+
+/* --- Results Section --- */
+.results-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+@media (min-width: 640px) {
+    .results-header {
+        flex-direction: row;
+    }
+}
+
+.status-box {
+    width: 100%;
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+}
+
+.status-box p {
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+.status-box .status-text {
+    font-size: 2.25rem;
+    font-weight: 800;
+    display: block;
+    margin-top: 0.25rem;
+}
+
+.status-excellent { background-color: #dcfce7; color: #166534; }
+.status-good { background-color: #f0fdf4; color: #15803d; }
+.status-caution { background-color: #fefce8; color: #a16207; }
+.status-unsafe { background-color: #fee2e2; color: #991b1b; }
+
+.results-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+    .results-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* --- Recommendations --- */
+.recommendations-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.recommendations-list li {
+    background-color: #fffbeb;
+    color: #b45309;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+    border-left: 4px solid #f59e0b;
+    display: flex;
+    align-items: center;
+}
+
+.recommendations-list li::before {
+    content: '⚠️';
+    margin-right: 0.75rem;
+    font-size: 1.25rem;
+}
+
+/* --- Performance Table --- */
+.performance-table {
+    width: 100%;
+    min-width: 100%;
+    font-size: 0.875rem;
+    text-align: left;
+    border-collapse: collapse;
+}
+
+.performance-table thead {
+    background-color: #f9fafb;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.performance-table th {
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.performance-table td {
+    padding: 0.75rem 1rem;
+    color: #4b5563;
+}
+
+.performance-table .text-center {
+    text-align: center;
+}
+
+.performance-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.performance-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.highlight-row {
+    background-color: #eff6ff;
+    border-left: 4px solid #3b82f6;
+    font-weight: 600;
+    color: #1e40af;
+}
